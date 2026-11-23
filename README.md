@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./neofetch.svg?v=1795320074" alt="Neofetch Profile" />
+  <img src="./neofetch.svg?v=1795409058" alt="Neofetch Profile" />
 </div>
